@@ -6,7 +6,7 @@ services:
       POSTGRES_PASSWORD: "root"
       POSTGRES_DB: "ny_taxi"
     volumes:
-      - D:\Documents\de_zoomcamp\module01\pipeline\ny_taxi_postgres_data:/var/lib/postgresql
+      - ${HOST_WORKDIR}/ny_taxi_postgres_data:/var/lib/postgresql
     ports:
       - "5432:5432"
     
@@ -16,7 +16,7 @@ services:
       PGADMIN_DEFAULT_EMAIL: "admin@admin.com"
       PGADMIN_DEFAULT_PASSWORD: "root"
     volumes:
-      - D:\Documents\de_zoomcamp\module01\pipeline\pgadmin_data:/var/lib/pgadmin
+      - ${HOST_WORKDIR}/pgadmin_data:/var/lib/pgadmin
     ports:
       - "8085:80"
 
