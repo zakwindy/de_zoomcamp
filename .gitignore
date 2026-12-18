@@ -1,6 +1,7 @@
 *.parquet
 .DS_Store
 my-creds.json
+.env_encoded
 
 # Local .terraform directories
 .terraform/
