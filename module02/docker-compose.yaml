@@ -3,10 +3,22 @@ volumes:
     driver: local
   kestra_postgres_data:
     driver: local
+    driver_opts:
+      type: "none"
+      device: "${HOST_WORKDIR}/kestra_postgres_data"
+      o: "bind"
   kestra_data:
     driver: local
+    driver_opts:
+      type: "none"
+      device: "${HOST_WORKDIR}/kestra_data"
+      o: "bind"
   kestra_tmp:
     driver: local
+    driver_opts:
+      type: "none"
+      device: "${HOST_WORKDIR}/kestra_tmp"
+      o: "bind"
 
 services:
   pgdatabase:
