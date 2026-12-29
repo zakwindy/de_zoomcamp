@@ -3,6 +3,9 @@
 my-creds.json
 .env_encoded
 
+# Ignore Kestra key value database
+_kv/
+
 # Local .terraform directories
 .terraform/
 
